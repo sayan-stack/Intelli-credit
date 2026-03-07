@@ -1,0 +1,937 @@
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --font-size: 16px;
+  --background: #ffffff;
+  --foreground: oklch(0.145 0 0);
+  --card: #ffffff;
+  --card-foreground: oklch(0.145 0 0);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.145 0 0);
+  --primary: #030213;
+  --primary-foreground: oklch(1 0 0);
+  --secondary: oklch(0.95 0.0058 264.53);
+  --secondary-foreground: #030213;
+  --muted: #ececf0;
+  --muted-foreground: #717182;
+  --accent: #e9ebef;
+  --accent-foreground: #030213;
+  --destructive: #d4183d;
+  --destructive-foreground: #ffffff;
+  --border: rgba(0, 0, 0, 0.1);
+  --input: transparent;
+  --input-background: #f3f3f5;
+  --switch-background: #cbced4;
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+  --ring: oklch(0.708 0 0);
+  --chart-1: oklch(0.646 0.222 41.116);
+  --chart-2: oklch(0.6 0.118 184.704);
+  --chart-3: oklch(0.398 0.07 227.392);
+  --chart-4: oklch(0.828 0.189 84.429);
+  --chart-5: oklch(0.769 0.188 70.08);
+  --radius: 0.625rem;
+  --sidebar: oklch(0.985 0 0);
+  --sidebar-foreground: oklch(0.145 0 0);
+  --sidebar-primary: #030213;
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.97 0 0);
+  --sidebar-accent-foreground: oklch(0.205 0 0);
+  --sidebar-border: oklch(0.922 0 0);
+  --sidebar-ring: oklch(0.708 0 0);
+}
+
+.dark {
+  --background: oklch(0.145 0 0);
+  --foreground: oklch(0.985 0 0);
+  --card: oklch(0.145 0 0);
+  --card-foreground: oklch(0.985 0 0);
+  --popover: oklch(0.145 0 0);
+  --popover-foreground: oklch(0.985 0 0);
+  --primary: oklch(0.985 0 0);
+  --primary-foreground: oklch(0.205 0 0);
+  --secondary: oklch(0.269 0 0);
+  --secondary-foreground: oklch(0.985 0 0);
+  --muted: oklch(0.269 0 0);
+  --muted-foreground: oklch(0.708 0 0);
+  --accent: oklch(0.269 0 0);
+  --accent-foreground: oklch(0.985 0 0);
+  --destructive: oklch(0.396 0.141 25.723);
+  --destructive-foreground: oklch(0.637 0.237 25.331);
+  --border: oklch(0.269 0 0);
+  --input: oklch(0.269 0 0);
+  --ring: oklch(0.439 0 0);
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+  --chart-1: oklch(0.488 0.243 264.376);
+  --chart-2: oklch(0.696 0.17 162.48);
+  --chart-3: oklch(0.769 0.188 70.08);
+  --chart-4: oklch(0.627 0.265 303.9);
+  --chart-5: oklch(0.645 0.246 16.439);
+  --sidebar: oklch(0.205 0 0);
+  --sidebar-foreground: oklch(0.985 0 0);
+  --sidebar-primary: oklch(0.488 0.243 264.376);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.269 0 0);
+  --sidebar-accent-foreground: oklch(0.985 0 0);
+  --sidebar-border: oklch(0.269 0 0);
+  --sidebar-ring: oklch(0.439 0 0);
+}
+
+[data-theme="green"] {
+  --primary: oklch(0.5 0.15 150);
+  --ring: oklch(0.5 0.15 150);
+}
+
+.dark[data-theme="green"] {
+  --primary: oklch(0.7 0.15 150);
+  --ring: oklch(0.7 0.15 150);
+}
+
+[data-theme="rose"] {
+  --primary: oklch(0.5 0.2 15);
+  --ring: oklch(0.5 0.2 15);
+}
+
+.dark[data-theme="rose"] {
+  --primary: oklch(0.7 0.2 15);
+  --ring: oklch(0.7 0.2 15);
+}
+
+[data-theme="neon-purple"],
+.dark[data-theme="neon-purple"] {
+  /* Text and base */
+  --foreground: #f8fafc;
+  
+  /* Cards: Dark Violet from the image widgets */
+  --card: #2e1a47; 
+  --card-foreground: #f8fafc;
+  --popover: #2e1a47;
+  --popover-foreground: #f8fafc;
+  
+  /* Vibrant Pins/Magenta/Cyan from the chart and buttons */
+  --primary: #ec4899; 
+  --primary-foreground: #ffffff;
+  --secondary: #06b6d4;
+  --secondary-foreground: #ffffff;
+  
+  /* Muted elements in the UI */
+  --muted: rgba(255, 255, 255, 0.08);
+  --muted-foreground: #cbd5e1;
+  
+  /* Orange from the chart/pills */
+  --accent: #f59e0b; 
+  --accent-foreground: #ffffff;
+  
+  --destructive: #ef4444;
+  --destructive-foreground: #ffffff;
+  
+  /* Borders and Inputs: Semi-transparent to blend with the dark violet */
+  --border: rgba(255, 255, 255, 0.1);
+  --input: rgba(255, 255, 255, 0.1);
+  --input-background: rgba(0, 0, 0, 0.25);
+  --ring: #ec4899;
+  
+  /* Precise chart colors extracted from the donut chart */
+  --chart-1: #d946ef; /* Bright Purple */
+  --chart-2: #3b82f6; /* Deep Blue */
+  --chart-3: #f59e0b; /* Bright Orange */
+  --chart-4: #06b6d4; /* Vivid Cyan */
+  --chart-5: #10b981; /* Emerald Green */
+  
+  --sidebar: #1e1b4b;
+  --sidebar-foreground: #f8fafc;
+  --sidebar-primary: #ec4899;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: rgba(255, 255, 255, 0.1);
+  --sidebar-accent-foreground: #f8fafc;
+  --sidebar-border: rgba(255, 255, 255, 0.05);
+  --sidebar-ring: #ec4899;
+  
+  /* The glow shadow for the cards and active elements */
+  --glow-shadow: 0 10px 40px -10px rgba(0, 0, 0, 0.6), inset 0 1px 1px rgba(255, 255, 255, 0.15);
+  
+  /* Increased border radius for that glossy modern look */
+  --radius: 1.25rem;
+}
+
+/* Global Application to Body for the Gradient Background */
+html[data-theme="neon-purple"] body {
+  /* Replicating the diagonal gradient: 50% darker variant */
+  background: linear-gradient(135deg, #0f0d25 0%, #3e1d76 40%, #76244c 75%, #035b6a 100%) !important;
+  background-attachment: fixed !important;
+  color: var(--foreground) !important;
+}
+
+/* Ensure background containers are completely transparent so the body gradient shines through */
+html[data-theme="neon-purple"] .bg-background {
+  background-color: transparent !important;
+}
+
+/* Perfect replica of the image's Card stylings with Gradient Backgrounds */
+html[data-theme="neon-purple"] .bg-card {
+  /* Creating the top-left to bottom-right vibrant-to-deep gradient */
+  background: linear-gradient(135deg, rgba(121, 40, 142, 0.85) 0%, rgba(45, 25, 85, 0.9) 50%, rgba(20, 10, 45, 0.95) 100%) !important;
+  box-shadow: var(--glow-shadow) !important;
+  /* Soft semi-transparent border to emphasize the glass card edge */
+  border: 1px solid rgba(255, 255, 255, 0.08) !important; 
+  backdrop-filter: blur(12px) !important;
+}
+
+html[data-theme="neon-purple"] .border-border {
+  border-color: rgba(255, 255, 255, 0.08) !important;
+}
+
+/* Perfect replica of the image's gradient pill buttons */
+html[data-theme="neon-purple"] .bg-primary,
+html[data-theme="neon-purple"] button.bg-primary {
+  background: linear-gradient(to right, #ec4899, #8b5cf6) !important;
+  color: #ffffff !important;
+  border: none !important;
+  box-shadow: 0 4px 15px rgba(236, 72, 153, 0.4) !important;
+}
+
+html[data-theme="neon-purple"] .text-primary {
+  color: #f472b6 !important; /* Lighter pink for text clarity */
+}
+
+/* Yellowish/Orange Gradient Details */
+html[data-theme="neon-purple"] .bg-accent,
+html[data-theme="neon-purple"] button.bg-accent {
+  background: linear-gradient(to right, #f59e0b, #fcd34d) !important;
+  color: #1e1b4b !important; /* Deep dark indigo for high contrast on yellow */
+  border: none !important;
+  box-shadow: 0 4px 15px rgba(245, 158, 11, 0.4) !important;
+}
+
+html[data-theme="neon-purple"] .text-accent {
+  color: #fbbf24 !important;
+}
+
+/* Greenish/Cyan Gradient Details */
+html[data-theme="neon-purple"] .bg-secondary,
+html[data-theme="neon-purple"] button.bg-secondary {
+  background: linear-gradient(to right, #06b6d4, #10b981) !important;
+  color: #ffffff !important; /* Solid white for high contrast on deep teal/green */
+  border: none !important;
+  box-shadow: 0 4px 15px rgba(16, 185, 129, 0.4) !important;
+}
+
+html[data-theme="neon-purple"] .text-secondary {
+  color: #34d399 !important;
+}
+
+/* Destructive (Red/Orange) Gradient Details */
+html[data-theme="neon-purple"] .bg-destructive,
+html[data-theme="neon-purple"] button.bg-destructive {
+  background: linear-gradient(to right, #ef4444, #f97316) !important;
+  color: #ffffff !important; /* Solid white for high contrast on red */
+  border: none !important;
+  box-shadow: 0 4px 15px rgba(239, 68, 68, 0.4) !important;
+}
+
+/* ==========================================================================
+   BRONZE THEME (Warm, glowing dark orange/red/black)
+   ========================================================================== */
+[data-theme="bronze"] {
+  --background: oklch(0.12 0.02 20); /* Deep warm black/brown */
+  --foreground: oklch(0.95 0.05 60); /* Bright warm off-white/yellow */
+  
+  --card: oklch(0.18 0.05 30); /* Dark reddish-brown base */
+  --card-foreground: oklch(0.95 0.05 60);
+  
+  --popover: oklch(0.15 0.04 25);
+  --popover-foreground: oklch(0.95 0.05 60);
+  
+  --primary: oklch(0.75 0.2 60); /* Vibrant Gold/Yellow */
+  --primary-foreground: oklch(0.1 0.05 20);
+  
+  --secondary: oklch(0.6 0.25 40); /* Vivid Orange */
+  --secondary-foreground: oklch(0.95 0.05 60);
+  
+  --muted: oklch(0.2 0.03 25);
+  --muted-foreground: oklch(0.65 0.05 40);
+  
+  --accent: oklch(0.5 0.2 25); /* Deep Red/Bronze */
+  --accent-foreground: oklch(0.95 0.05 60);
+  
+  --destructive: oklch(0.6 0.25 20);
+  --destructive-foreground: oklch(0.95 0.05 60);
+  
+  --border: oklch(0.25 0.05 30);
+  --input: oklch(0.25 0.05 30);
+  --ring: oklch(0.6 0.25 40);
+
+  /* Deep red/orange ambient glow shadow */
+  --glow-shadow: 0 10px 40px -10px rgba(234, 88, 12, 0.3), inset 0 1px 1px rgba(255, 237, 213, 0.1);
+  --radius: 1.5rem; /* Highly rounded elements like the image */
+}
+
+/* Global Background */
+html[data-theme="bronze"] body {
+  /* Almost solid black, with the faintest warm red ambient tint in the center */
+  background: radial-gradient(circle at center, #1c0e0c 0%, #0a0505 100%) !important;
+  background-attachment: fixed !important;
+  color: var(--foreground) !important;
+}
+
+html[data-theme="bronze"] .bg-background {
+  background-color: transparent !important;
+}
+
+/* Specific Card overrides to mimic the smooth inner orange/red gradients */
+html[data-theme="bronze"] .bg-card {
+  /* Default Bronze Card - Glowing from the bottom */
+  background: linear-gradient(180deg, rgba(30, 15, 10, 0.9) 0%, rgba(90, 25, 10, 0.85) 60%, rgba(180, 50, 0, 0.7) 100%) !important;
+  box-shadow: var(--glow-shadow) !important;
+  border: 1px solid rgba(255, 200, 150, 0.1) !important; 
+  backdrop-filter: blur(12px) !important;
+  position: relative;
+  overflow: hidden;
+}
+
+/* ==========================================================================
+   BRONZE THEME: UNIQUE CARD PATTERNS 
+   ========================================================================== */
+
+/* 1. Radial ORB Center - Massive glowing core, dark edges */
+html[data-theme="bronze"] .pattern-radial {
+  background: radial-gradient(circle at 50% 50%, rgba(249, 115, 22, 0.5) 0%, rgba(185, 28, 28, 0.4) 40%, rgba(15, 5, 0, 0.95) 100%) !important;
+}
+
+/* 2. Wave Separator - Smooth intersected radial separating bright top from dark bottom */
+html[data-theme="bronze"] .pattern-wave {
+  background: 
+    radial-gradient(ellipse 150% 60% at 50% 100%, rgba(253, 186, 116, 0.45) 0%, transparent 60%),
+    linear-gradient(180deg, rgba(15, 5, 0, 0.95) 0%, rgba(153, 27, 27, 0.6) 100%) !important;
+}
+
+/* 3. Bottom Flare - Intense linear sweep up from the very bottom edge */
+html[data-theme="bronze"] .pattern-flare {
+  background: linear-gradient(0deg, rgba(253, 224, 71, 0.4) 0%, rgba(234, 88, 12, 0.6) 20%, rgba(15, 5, 0, 0.9) 80%) !important;
+}
+
+/* 4. Diagonal Slash - Strong structural angled glow */
+html[data-theme="bronze"] .pattern-diagonal {
+  background: linear-gradient(135deg, rgba(15, 5, 0, 0.95) 20%, rgba(153, 27, 27, 0.5) 50%, rgba(250, 204, 21, 0.3) 100%) !important;
+}
+
+html[data-theme="bronze"] .border-border {
+  border-color: rgba(255, 200, 150, 0.1) !important;
+}
+
+/* Primary buttons/elements (Vibrant Orange/Yellow gradients) */
+html[data-theme="bronze"] .bg-primary,
+html[data-theme="bronze"] button.bg-primary {
+  background: linear-gradient(to bottom, #fde047, #f97316) !important;
+  color: #271003 !important; /* Very dark brown text for maximum contrast on bright yellow */
+  border: none !important;
+  box-shadow: 0 4px 20px rgba(249, 115, 22, 0.3) !important;
+}
+
+html[data-theme="bronze"] .text-primary {
+  color: #facc15 !important; /* Bright gold for text */
+}
+
+/* Secondary Elements (Deeper Red/Orange) */
+html[data-theme="bronze"] .bg-secondary,
+html[data-theme="bronze"] button.bg-secondary {
+  background: linear-gradient(to bottom, #f97316, #b91c1c) !important;
+  color: #fffaf0 !important;
+  border: none !important;
+  box-shadow: 0 4px 20px rgba(185, 28, 28, 0.3) !important;
+}
+
+html[data-theme="bronze"] .text-secondary {
+  color: #fb923c !important; /* Vivid orange */
+}
+
+/* Accent Elements (Deep Bronze/Brown with slight yellow tint) */
+html[data-theme="bronze"] .bg-accent,
+html[data-theme="bronze"] button.bg-accent {
+  background: linear-gradient(to right, #9a3412, #ea580c) !important;
+  color: #fffaf0 !important;
+  border: none !important;
+  box-shadow: 0 4px 15px rgba(234, 88, 12, 0.25) !important;
+}
+
+html[data-theme="bronze"] .text-accent {
+  color: #fdba74 !important; /* Peach/Orange */
+}
+
+[data-theme="neon-cyan"] {
+  --background: oklch(0.12 0.02 200);
+  --foreground: oklch(0.95 0 0);
+  --card: oklch(0.16 0.03 200);
+  --card-foreground: oklch(0.95 0 0);
+  --popover: oklch(0.16 0.03 200);
+  --popover-foreground: oklch(0.95 0 0);
+  --primary: oklch(0.7 0.2 200);
+  --primary-foreground: oklch(0.1 0 0);
+  --secondary: oklch(0.6 0.25 340);
+  --secondary-foreground: oklch(0.1 0 0);
+  --muted: oklch(0.2 0.02 200);
+  --muted-foreground: oklch(0.7 0.02 200);
+  --accent: oklch(0.3 0.1 200);
+  --accent-foreground: oklch(0.95 0 0);
+  --destructive: oklch(0.6 0.25 20);
+  --destructive-foreground: oklch(0.1 0 0);
+  --border: oklch(0.25 0.04 200);
+  --input: oklch(0.25 0.04 200);
+  --ring: oklch(0.7 0.2 200);
+  --glow-shadow: 0 0 20px oklch(0.7 0.2 200 / 0.3);
+}
+
+.dark[data-theme="neon-cyan"] {
+  --background: oklch(0.12 0.02 200);
+  --foreground: oklch(0.95 0 0);
+  --card: oklch(0.16 0.03 200);
+  --card-foreground: oklch(0.95 0 0);
+  --popover: oklch(0.16 0.03 200);
+  --popover-foreground: oklch(0.95 0 0);
+  --primary: oklch(0.7 0.2 200);
+  --primary-foreground: oklch(0.1 0 0);
+  --secondary: oklch(0.6 0.25 340);
+  --secondary-foreground: oklch(0.1 0 0);
+  --muted: oklch(0.2 0.02 200);
+  --muted-foreground: oklch(0.7 0.02 200);
+  --accent: oklch(0.3 0.1 200);
+  --accent-foreground: oklch(0.95 0 0);
+  --destructive: oklch(0.6 0.25 20);
+  --destructive-foreground: oklch(0.1 0 0);
+  --border: oklch(0.25 0.04 200);
+  --input: oklch(0.25 0.04 200);
+  --ring: oklch(0.7 0.2 200);
+  --glow-shadow: 0 0 30px oklch(0.7 0.2 200 / 0.5);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-input-background: var(--input-background);
+  --color-switch-background: var(--switch-background);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --box-shadow-neon: var(--glow-shadow, 0 4px 6px -1px rgb(0 0 0 / 0.1));
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+
+  /**
+  * Default typography styles for HTML elements (h1-h4, p, label, button, input).
+  * These are in @layer base, so Tailwind utility classes (like text-sm, text-lg) automatically override them.
+  */
+
+  html {
+    font-size: var(--font-size);
+  }
+
+  h1 {
+    font-size: var(--text-2xl);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  h2 {
+    font-size: var(--text-xl);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  h3 {
+    font-size: var(--text-lg);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  h4 {
+    font-size: var(--text-base);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  label {
+    font-size: var(--text-base);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  button {
+    font-size: var(--text-base);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  input {
+    font-size: var(--text-base);
+    font-weight: var(--font-weight-normal);
+    line-height: 1.5;
+  }
+}
+
+/* Custom animations for Intelli-Credit */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -1000px 0;
+  }
+
+  100% {
+    background-position: 1000px 0;
+  }
+}
+
+@keyframes pulse-glow {
+
+  0%,
+  100% {
+    box-shadow: 0 0 20px rgba(59, 130, 246, 0.3);
+  }
+
+  50% {
+    box-shadow: 0 0 40px rgba(59, 130, 246, 0.6);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp 0.5s ease-out;
+}
+
+.animate-shimmer {
+  animation: shimmer 2s infinite linear;
+  background: linear-gradient(to right,
+      transparent 0%,
+      rgba(255, 255, 255, 0.3) 50%,
+      transparent 100%);
+  background-size: 1000px 100%;
+}
+
+/* ==========================================================================
+   COSMIC BLUE THEME (Deep Space / Hero Section Vibe)
+   ========================================================================== */
+[data-theme="cosmic-blue"],
+.dark[data-theme="cosmic-blue"] {
+  --foreground: #e2e8f0;
+
+  --card: #0f172a;
+  --card-foreground: #e2e8f0;
+  --popover: #0f172a;
+  --popover-foreground: #e2e8f0;
+
+  --primary: #6366f1;       /* Indigo */
+  --primary-foreground: #ffffff;
+  --secondary: #3b82f6;     /* Blue */
+  --secondary-foreground: #ffffff;
+
+  --muted: rgba(255, 255, 255, 0.06);
+  --muted-foreground: #94a3b8;
+
+  --accent: #f97316;        /* Orange accent from the orbs */
+  --accent-foreground: #ffffff;
+
+  --destructive: #ef4444;
+  --destructive-foreground: #ffffff;
+
+  --border: rgba(255, 255, 255, 0.08);
+  --input: rgba(255, 255, 255, 0.08);
+  --input-background: rgba(0, 0, 0, 0.3);
+  --ring: #6366f1;
+
+  --chart-1: #6366f1;
+  --chart-2: #3b82f6;
+  --chart-3: #f97316;
+  --chart-4: #06b6d4;
+  --chart-5: #10b981;
+
+  --sidebar: #0a0f1e;
+  --sidebar-foreground: #e2e8f0;
+  --sidebar-primary: #6366f1;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: rgba(255, 255, 255, 0.08);
+  --sidebar-accent-foreground: #e2e8f0;
+  --sidebar-border: rgba(255, 255, 255, 0.05);
+  --sidebar-ring: #6366f1;
+
+  --glow-shadow: 0 10px 40px -10px rgba(99, 102, 241, 0.3), inset 0 1px 1px rgba(255, 255, 255, 0.1);
+  --radius: 1.25rem;
+}
+
+html[data-theme="cosmic-blue"] body {
+  background: linear-gradient(160deg, #030318 0%, #0a1628 30%, #0f1a30 60%, #050510 100%) !important;
+  background-attachment: fixed !important;
+  color: var(--foreground) !important;
+}
+
+/* ---- Background Containers ---- */
+html[data-theme="cosmic-blue"] .bg-background {
+  background-color: transparent !important;
+}
+
+/* ---- Cards: Glassmorphic deep navy gradient with glow border ---- */
+html[data-theme="cosmic-blue"] .bg-card {
+  background: linear-gradient(145deg, rgba(10, 18, 38, 0.92) 0%, rgba(15, 25, 50, 0.88) 40%, rgba(8, 14, 30, 0.95) 100%) !important;
+  box-shadow: 
+    0 0 1px rgba(99, 130, 255, 0.4),
+    0 4px 24px -4px rgba(0, 0, 0, 0.6),
+    inset 0 1px 0 rgba(255, 255, 255, 0.04) !important;
+  border: 1px solid rgba(99, 130, 255, 0.12) !important;
+  backdrop-filter: blur(16px) !important;
+}
+
+/* ---- Borders: subtle cyan/blue glow ---- */
+html[data-theme="cosmic-blue"] .border-border {
+  border-color: rgba(99, 130, 255, 0.10) !important;
+}
+
+/* ---- Header & Nav: deep glass with glow underline ---- */
+html[data-theme="cosmic-blue"] header,
+html[data-theme="cosmic-blue"] nav {
+  background: rgba(6, 10, 28, 0.85) !important;
+  backdrop-filter: blur(20px) !important;
+  border-color: rgba(99, 130, 255, 0.08) !important;
+}
+
+/* ---- Primary Button: Indigo-to-Blue gradient ---- */
+html[data-theme="cosmic-blue"] .bg-primary,
+html[data-theme="cosmic-blue"] button.bg-primary,
+html[data-theme="cosmic-blue"] [class*="bg-primary"] {
+  background: linear-gradient(135deg, #6366f1, #3b82f6) !important;
+  color: #ffffff !important;
+  border: 1px solid rgba(99, 102, 241, 0.3) !important;
+  box-shadow: 0 4px 20px rgba(99, 102, 241, 0.35) !important;
+}
+html[data-theme="cosmic-blue"] .bg-primary:hover,
+html[data-theme="cosmic-blue"] button.bg-primary:hover {
+  box-shadow: 0 6px 30px rgba(99, 102, 241, 0.5) !important;
+}
+
+html[data-theme="cosmic-blue"] .text-primary {
+  color: #818cf8 !important;
+}
+
+/* ---- Secondary: Blue-to-Cyan gradient ---- */
+html[data-theme="cosmic-blue"] .bg-secondary,
+html[data-theme="cosmic-blue"] button.bg-secondary {
+  background: linear-gradient(135deg, #3b82f6, #06b6d4) !important;
+  color: #ffffff !important;
+  border: none !important;
+  box-shadow: 0 4px 15px rgba(59, 130, 246, 0.3) !important;
+}
+
+html[data-theme="cosmic-blue"] .text-secondary {
+  color: #60a5fa !important;
+}
+
+/* ---- Accent: Orange gradient ---- */
+html[data-theme="cosmic-blue"] .bg-accent,
+html[data-theme="cosmic-blue"] button.bg-accent {
+  background: linear-gradient(135deg, #f97316, #fbbf24) !important;
+  color: #0f172a !important;
+  border: none !important;
+  box-shadow: 0 4px 15px rgba(249, 115, 22, 0.3) !important;
+}
+
+html[data-theme="cosmic-blue"] .text-accent {
+  color: #fb923c !important;
+}
+
+/* ---- Muted backgrounds: ultra-dark glass ---- */
+html[data-theme="cosmic-blue"] .bg-muted {
+  background: rgba(255, 255, 255, 0.04) !important;
+  border: 1px solid rgba(255, 255, 255, 0.06) !important;
+}
+
+html[data-theme="cosmic-blue"] .text-muted-foreground {
+  color: #94a3b8 !important;
+}
+
+/* ---- Form Inputs: dark glass with glow focus ---- */
+html[data-theme="cosmic-blue"] input,
+html[data-theme="cosmic-blue"] textarea,
+html[data-theme="cosmic-blue"] select,
+html[data-theme="cosmic-blue"] [role="combobox"] {
+  background: rgba(6, 12, 30, 0.7) !important;
+  border: 1px solid rgba(99, 130, 255, 0.12) !important;
+  color: #e2e8f0 !important;
+  transition: all 0.3s ease !important;
+}
+html[data-theme="cosmic-blue"] input:focus,
+html[data-theme="cosmic-blue"] textarea:focus,
+html[data-theme="cosmic-blue"] select:focus,
+html[data-theme="cosmic-blue"] [role="combobox"]:focus {
+  border-color: rgba(99, 102, 241, 0.5) !important;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.15), 0 0 20px rgba(99, 102, 241, 0.1) !important;
+  outline: none !important;
+}
+html[data-theme="cosmic-blue"] input::placeholder,
+html[data-theme="cosmic-blue"] textarea::placeholder {
+  color: #475569 !important;
+}
+
+/* ---- Select Dropdown ---- */
+html[data-theme="cosmic-blue"] [data-radix-popper-content-wrapper] > div,
+html[data-theme="cosmic-blue"] [role="listbox"] {
+  background: rgba(10, 18, 38, 0.98) !important;
+  border: 1px solid rgba(99, 130, 255, 0.15) !important;
+  backdrop-filter: blur(20px) !important;
+}
+
+/* ---- Tabs: glassmorphic pill selector ---- */
+html[data-theme="cosmic-blue"] [role="tablist"] {
+  background: rgba(6, 12, 30, 0.6) !important;
+  border: 1px solid rgba(99, 130, 255, 0.08) !important;
+  border-radius: 12px !important;
+  padding: 4px !important;
+}
+html[data-theme="cosmic-blue"] [role="tab"] {
+  color: #94a3b8 !important;
+  border-radius: 8px !important;
+  transition: all 0.3s ease !important;
+}
+html[data-theme="cosmic-blue"] [role="tab"][data-state="active"] {
+  background: linear-gradient(135deg, rgba(99, 102, 241, 0.3), rgba(59, 130, 246, 0.2)) !important;
+  color: #e2e8f0 !important;
+  box-shadow: 0 0 12px rgba(99, 102, 241, 0.2) !important;
+  border: 1px solid rgba(99, 102, 241, 0.2) !important;
+}
+
+/* ---- Badges: glass with glow ---- */
+html[data-theme="cosmic-blue"] [class*="badge"],
+html[data-theme="cosmic-blue"] .inline-flex.items-center.rounded-full {
+  backdrop-filter: blur(8px) !important;
+}
+
+/* ---- Progress bar: gradient fill ---- */
+html[data-theme="cosmic-blue"] [role="progressbar"] > div {
+  background: linear-gradient(90deg, #6366f1, #3b82f6) !important;
+  box-shadow: 0 0 10px rgba(99, 102, 241, 0.4) !important;
+}
+html[data-theme="cosmic-blue"] [role="progressbar"] {
+  background: rgba(255, 255, 255, 0.06) !important;
+}
+
+/* ---- Separators ---- */
+html[data-theme="cosmic-blue"] [data-orientation="horizontal"] {
+  background: rgba(99, 130, 255, 0.08) !important;
+}
+
+/* ---- Outline Buttons: glass border ---- */
+html[data-theme="cosmic-blue"] .border-input,
+html[data-theme="cosmic-blue"] button[class*="outline"] {
+  border-color: rgba(99, 130, 255, 0.15) !important;
+  background: rgba(6, 12, 30, 0.5) !important;
+  color: #e2e8f0 !important;
+}
+html[data-theme="cosmic-blue"] button[class*="outline"]:hover {
+  background: rgba(99, 102, 241, 0.1) !important;
+  border-color: rgba(99, 102, 241, 0.3) !important;
+}
+
+/* ---- Table rows: alternate dark glass ---- */
+html[data-theme="cosmic-blue"] table tbody tr {
+  border-bottom: 1px solid rgba(99, 130, 255, 0.06) !important;
+}
+html[data-theme="cosmic-blue"] table tbody tr:hover {
+  background: rgba(99, 102, 241, 0.05) !important;
+}
+
+/* ---- Recharts (charts): transparent backgrounds ---- */
+html[data-theme="cosmic-blue"] .recharts-wrapper {
+  color: #94a3b8 !important;
+}
+html[data-theme="cosmic-blue"] .recharts-cartesian-grid-horizontal line,
+html[data-theme="cosmic-blue"] .recharts-cartesian-grid-vertical line {
+  stroke: rgba(99, 130, 255, 0.08) !important;
+}
+html[data-theme="cosmic-blue"] .recharts-tooltip-wrapper .recharts-default-tooltip {
+  background: rgba(10, 18, 38, 0.95) !important;
+  border: 1px solid rgba(99, 130, 255, 0.2) !important;
+  border-radius: 12px !important;
+  backdrop-filter: blur(16px) !important;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5) !important;
+}
+
+/* ---- Sheet / Dialog overlays ---- */
+html[data-theme="cosmic-blue"] [role="dialog"] {
+  background: rgba(10, 18, 38, 0.95) !important;
+  border: 1px solid rgba(99, 130, 255, 0.12) !important;
+  backdrop-filter: blur(24px) !important;
+}
+
+/* ---- Scrollbar: dark themed ---- */
+html[data-theme="cosmic-blue"] ::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+html[data-theme="cosmic-blue"] ::-webkit-scrollbar-track {
+  background: transparent;
+}
+html[data-theme="cosmic-blue"] ::-webkit-scrollbar-thumb {
+  background: rgba(99, 130, 255, 0.2);
+  border-radius: 3px;
+}
+html[data-theme="cosmic-blue"] ::-webkit-scrollbar-thumb:hover {
+  background: rgba(99, 130, 255, 0.35);
+}
+
+/* ---- Toast notifications ---- */
+html[data-theme="cosmic-blue"] [data-sonner-toaster] [data-sonner-toast] {
+  background: rgba(10, 18, 38, 0.95) !important;
+  border: 1px solid rgba(99, 130, 255, 0.15) !important;
+  color: #e2e8f0 !important;
+  backdrop-filter: blur(16px) !important;
+}
+
+/* ---- Card Hover: subtle glow lift ---- */
+html[data-theme="cosmic-blue"] .bg-card:hover {
+  box-shadow:
+    0 0 2px rgba(99, 130, 255, 0.5),
+    0 8px 32px -4px rgba(0, 0, 0, 0.5),
+    inset 0 1px 0 rgba(255, 255, 255, 0.06) !important;
+}
+
+/* ---- Label text ---- */
+html[data-theme="cosmic-blue"] label {
+  color: #cbd5e1 !important;
+}
+
+/* ==========================================================================
+   HERO SECTION: Theme-Aware CSS Custom Properties 
+   Each theme defines its own hero background, orb colors, and text tints
+   so the hero section can adapt to the selected theme.
+   ========================================================================== */
+
+/* Default (no data-theme or "default") */
+:root {
+  --hero-bg: #05050f;
+  --hero-orb-warm: rgba(249, 115, 22, 0.20);
+  --hero-orb-cool: rgba(99, 102, 241, 0.30);
+  --hero-text: #f1f5f9;
+  --hero-text-muted: #64748b;
+  --hero-accent: #6366f1;
+  --hero-card-bg: rgba(15, 23, 42, 0.80);
+  --hero-border: rgba(255, 255, 255, 0.08);
+  --hero-grid-opacity: 0.03;
+}
+
+[data-theme="neon-purple"] {
+  --hero-bg: #0d0625;
+  --hero-orb-warm: rgba(236, 72, 153, 0.25);
+  --hero-orb-cool: rgba(139, 92, 246, 0.35);
+  --hero-text: #f8fafc;
+  --hero-text-muted: #a78bfa;
+  --hero-accent: #ec4899;
+  --hero-card-bg: rgba(46, 26, 71, 0.85);
+  --hero-border: rgba(236, 72, 153, 0.15);
+  --hero-grid-opacity: 0.04;
+}
+
+[data-theme="neon-cyan"] {
+  --hero-bg: #030f14;
+  --hero-orb-warm: rgba(6, 182, 212, 0.25);
+  --hero-orb-cool: rgba(16, 185, 129, 0.30);
+  --hero-text: #ecfdf5;
+  --hero-text-muted: #5eead4;
+  --hero-accent: #06b6d4;
+  --hero-card-bg: rgba(3, 15, 20, 0.85);
+  --hero-border: rgba(6, 182, 212, 0.15);
+  --hero-grid-opacity: 0.04;
+}
+
+[data-theme="bronze"] {
+  --hero-bg: #0a0505;
+  --hero-orb-warm: rgba(234, 88, 12, 0.30);
+  --hero-orb-cool: rgba(153, 27, 27, 0.25);
+  --hero-text: #fef3c7;
+  --hero-text-muted: #b45309;
+  --hero-accent: #f59e0b;
+  --hero-card-bg: rgba(30, 15, 10, 0.85);
+  --hero-border: rgba(255, 200, 150, 0.1);
+  --hero-grid-opacity: 0.02;
+}
+
+[data-theme="cosmic-blue"] {
+  --hero-bg: #030318;
+  --hero-orb-warm: rgba(249, 115, 22, 0.22);
+  --hero-orb-cool: rgba(99, 102, 241, 0.35);
+  --hero-text: #e2e8f0;
+  --hero-text-muted: #6366f1;
+  --hero-accent: #6366f1;
+  --hero-card-bg: rgba(15, 23, 42, 0.85);
+  --hero-border: rgba(99, 102, 241, 0.12);
+  --hero-grid-opacity: 0.03;
+}
+
+[data-theme="green"] {
+  --hero-bg: #030d08;
+  --hero-orb-warm: rgba(16, 185, 129, 0.25);
+  --hero-orb-cool: rgba(5, 150, 105, 0.30);
+  --hero-text: #ecfdf5;
+  --hero-text-muted: #34d399;
+  --hero-accent: #10b981;
+  --hero-card-bg: rgba(3, 13, 8, 0.85);
+  --hero-border: rgba(16, 185, 129, 0.12);
+  --hero-grid-opacity: 0.03;
+}
+
+[data-theme="rose"] {
+  --hero-bg: #0d0308;
+  --hero-orb-warm: rgba(244, 63, 94, 0.25);
+  --hero-orb-cool: rgba(190, 18, 60, 0.30);
+  --hero-text: #fff1f2;
+  --hero-text-muted: #fb7185;
+  --hero-accent: #f43f5e;
+  --hero-card-bg: rgba(13, 3, 8, 0.85);
+  --hero-border: rgba(244, 63, 94, 0.12);
+  --hero-grid-opacity: 0.03;
+}
